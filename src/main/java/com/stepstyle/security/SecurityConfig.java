@@ -31,6 +31,7 @@ public class SecurityConfig {
 
     private static final List<String> PRODUCTION_ORIGINS = List.of(
             "https://palani-footwear.vercel.app",
+            "https://palani-footwear-admin-panel.vercel.app",
             "https://shoe-shop-customer.vercel.app",
             "https://shoe-shop-admin.vercel.app"
     );
