@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.stepstyle.AuthControllerIntegrationTest
 -------------------------------------------------------------------------------
-Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.61 s -- in com.stepstyle.AuthControllerIntegrationTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 26.52 s -- in com.stepstyle.AuthControllerIntegrationTest

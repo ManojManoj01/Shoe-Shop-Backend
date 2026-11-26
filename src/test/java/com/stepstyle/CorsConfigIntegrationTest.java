@@ -25,6 +25,7 @@ class CorsConfigIntegrationTest {
 
     @ParameterizedTest
     @ValueSource(strings = {
+            "https://palani-footwear.vercel.app",
             "https://shoe-shop-customer.vercel.app",
             "https://shoe-shop-admin.vercel.app",
             "http://localhost:4200"
@@ -42,6 +43,7 @@ class CorsConfigIntegrationTest {
 
     @ParameterizedTest
     @ValueSource(strings = {
+            "https://palani-footwear.vercel.app",
             "https://shoe-shop-customer.vercel.app",
             "https://shoe-shop-admin.vercel.app",
             "http://localhost:4200"
