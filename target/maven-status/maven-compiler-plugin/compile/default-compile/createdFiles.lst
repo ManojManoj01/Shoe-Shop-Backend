@@ -58,6 +58,7 @@ com\stepstyle\entity\CartItem.class
 com\stepstyle\exception\ResourceNotFoundException.class
 com\stepstyle\entity\ContactMessage.class
 com\stepstyle\repository\UserRepository.class
+com\stepstyle\config\CorsConfig.class
 com\stepstyle\repository\ShopRepository.class
 com\stepstyle\dto\CategoryRequestDto.class
 com\stepstyle\dto\CreateOrderRequest.class
@@ -108,6 +109,7 @@ com\stepstyle\dto\DashboardStatsDto.class
 com\stepstyle\security\JwtTokenProvider.class
 com\stepstyle\entity\Shop.class
 com\stepstyle\controller\AuthController.class
+com\stepstyle\config\CorsConfig$1.class
 com\stepstyle\service\impl\MailServiceImpl.class
 com\stepstyle\service\MailService.class
 com\stepstyle\entity\OrderItem.class

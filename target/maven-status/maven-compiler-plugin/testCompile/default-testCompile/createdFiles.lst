@@ -3,4 +3,5 @@ com\stepstyle\UserIsolationIntegrationTest.class
 com\stepstyle\OrderControllerIntegrationTest.class
 com\stepstyle\AuthControllerIntegrationTest.class
 com\stepstyle\ProductControllerIntegrationTest.class
+com\stepstyle\CorsConfigIntegrationTest.class
 com\stepstyle\CartControllerIntegrationTest.class

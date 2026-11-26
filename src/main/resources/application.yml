@@ -109,9 +109,9 @@ app:
     refresh-cookie-name: stepstyle_refresh_token
 
   # CORS Allowed Origins
-  # Both Admin Panel (port 4201) and Customer Website (port 4200)
+  # Production Vercel apps + Local Admin Panel (port 4201) and Customer Website (port 4200)
   cors:
-    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:4201,http://localhost:4200,http://127.0.0.1:4201,http://127.0.0.1:4200}
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:https://shoe-shop-customer.vercel.app,https://shoe-shop-admin.vercel.app,http://localhost:4201,http://localhost:4200,http://127.0.0.1:4201,http://127.0.0.1:4200}
 
   # Admin Startup Bootstrap
   # Password is read from ADMIN_BOOTSTRAP_PASSWORD environment variable or defaults to Password@123
